@@ -89,6 +89,54 @@ header { margin-bottom: 24px; }
   line-height: 1.6;
 }
 
+/* ── Info card ──────────────────────────────────────────── */
+.info-card {
+  background: var(--white);
+  border: var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-black);
+  padding: 20px 24px;
+  margin-bottom: 24px;
+}
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+  counter-reset: info-step;
+}
+
+.info-list li {
+  position: relative;
+  padding-left: 28px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--brown);
+  counter-increment: info-step;
+}
+
+.info-list li::before {
+  content: counter(info-step);
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--golden);
+  color: var(--near-black);
+  border: 1.5px solid var(--near-black);
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.info-list strong { color: var(--near-black); }
+
 /* ── Framework tab strip ────────────────────────────────── */
 .fw-tab-strip {
   display: flex;
@@ -340,8 +388,16 @@ header { margin-bottom: 24px; }
     <h1 class="page-title">
       <span class="title-dark">Positioning</span> <span class="title-accent">Builder</span>
     </h1>
-    <p class="subtitle">Pick a framework, answer the questions, and watch your positioning come together. Each one forces you to see your product through your customer's eyes: not just what it does, but why anyone should care.</p>
+    <p class="subtitle">Turn a few plain-language answers into a ready-to-use positioning statement.</p>
   </header>
+
+  <div class="info-card">
+    <ol class="info-list">
+      <li><strong>Positioning</strong> is the short answer to "who's this for, and why pick it over what they use today."</li>
+      <li>Answer a few plain-language questions about your product, customer, and competitor.</li>
+      <li>Get a finished statement — worded the way your chosen framework builds it. Switch frameworks and the argument itself changes, not just the wording.</li>
+    </ol>
+  </div>
 
   <!-- Framework tab strip -->
   <div class="fw-tab-strip" role="tablist">
