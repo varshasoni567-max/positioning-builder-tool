@@ -4,59 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Positioning Builder</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --sand:         #F4F0E8;
-  --terra:        #C4622A;
-  --golden:       #E8C87A;
-  --near-black:   #1A1A1A;
-  --brown:        #6A5A4A;
+  --sand:         #F7F4EC;
+  --terra:        #D69C8C;
+  --golden:       #F0C9BA;
+  --near-black:   #131210;
+  --brown:        #6B6558;
   --white:        #FFFFFF;
-  --border:       2.5px solid #1A1A1A;
-  --shadow-black: 4px 4px 0 #1A1A1A;
-  --shadow-terra: 4px 4px 0 #C4622A;
+  --border:       2px solid #131210;
+  --shadow-black: 4px 4px 0 #131210;
+  --shadow-terra: 4px 4px 0 #D69C8C;
 }
 
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   background: var(--sand);
   color: var(--near-black);
   min-height: 100vh;
   overflow-x: hidden;
-}
-
-/* ── Deco shapes ────────────────────────────────────────── */
-.deco-circle {
-  position: fixed;
-  top: -60px;
-  right: -60px;
-  width: 220px;
-  height: 220px;
-  border-radius: 50%;
-  border: 2.5px solid var(--near-black);
-  background: var(--golden);
-  opacity: 0.35;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.deco-rect {
-  position: fixed;
-  bottom: 40px;
-  left: -30px;
-  width: 120px;
-  height: 120px;
-  border: 2.5px solid var(--near-black);
-  background: var(--terra);
-  opacity: 0.18;
-  transform: rotate(18deg);
-  pointer-events: none;
-  z-index: 0;
 }
 
 /* ── Layout ─────────────────────────────────────────────── */
@@ -145,7 +113,7 @@ header { margin-bottom: 24px; }
 }
 
 .fw-tab {
-  font-family: 'Inter', sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -189,7 +157,7 @@ header { margin-bottom: 24px; }
 .card-actions { display: flex; gap: 8px; flex-shrink: 0; }
 
 .example-btn {
-  font-family: 'Inter', sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -207,7 +175,7 @@ header { margin-bottom: 24px; }
 .example-btn:active { transform: translate(1px, 1px); opacity: 1; }
 
 .clear-btn {
-  font-family: 'Inter', sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -215,7 +183,7 @@ header { margin-bottom: 24px; }
   border: var(--border);
   border-radius: 99px;
   background: var(--terra);
-  color: var(--white);
+  color: var(--near-black);
   cursor: pointer;
   white-space: nowrap;
   transition: box-shadow 0.12s, transform 0.1s;
@@ -263,7 +231,7 @@ header { margin-bottom: 24px; }
 
 .text-input,
 .textarea-input {
-  font-family: 'Inter', sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 14px;
   color: var(--near-black);
   background: var(--sand);
@@ -347,7 +315,7 @@ header { margin-bottom: 24px; }
   border-radius: 99px;
   cursor: pointer;
   color: var(--near-black);
-  font-family: 'Inter', sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -372,15 +340,10 @@ header { margin-bottom: 24px; }
   .field-row    { grid-template-columns: 1fr; }
   .fw-tab-strip { flex-wrap: wrap; }
   .card-top-inner { align-items: flex-start; }
-  .deco-circle  { width: 130px; height: 130px; top: -40px; right: -40px; }
-  .deco-rect    { display: none; }
 }
 </style>
 </head>
 <body>
-
-<div class="deco-circle"></div>
-<div class="deco-rect"></div>
 
 <div class="wrap">
 
